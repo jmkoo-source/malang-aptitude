@@ -1,0 +1,17 @@
+{
+  "name": "말랑적성",
+  "short_name": "말랑적성",
+  "description": "하루 10문제, 언어·수리·추리·공간 적성 문제를 난이도 하·중·상으로",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F2F4",
+  "theme_color": "#F5F2F4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
